@@ -1,26 +1,26 @@
 class Pilum < Formula
   desc "Multi-cloud deployment CLI - define once, deploy anywhere"
   homepage "https://github.com/SID-Technologies/pilum"
-  version "0.16.0"
+  version "0.16.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.0/pilum_v0.16.0_darwin_arm64.tar.gz"
-      sha256 "97de55679ae83aba48113a38ac057fd84056ff9b0b0d9fb44c3a549307e6b5d3"
+      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.2/pilum_v0.16.2_darwin_arm64.tar.gz"
+      sha256 "6c55b6983e8c9666fd78c20ddcef248423c6e0998fe02dab8c1615c413ea5d82"
     else
-      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.0/pilum_v0.16.0_darwin_amd64.tar.gz"
-      sha256 "3bb0e7acb8a53a884cef51168e3fb7bd53087b8cdde8fb7c1d4b4ad43c19d5d6"
+      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.2/pilum_v0.16.2_darwin_amd64.tar.gz"
+      sha256 "a05fba1a2e2f9370a7f4b8caaf162c1f8b902814c404a8fec47dda7adfa8c982"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.0/pilum_v0.16.0_linux_arm64.tar.gz"
-      sha256 "ae8c8fcce75c21b5b1cf1f4bc0604ff4074f976ad513005af9abb215ce223c0e"
+      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.2/pilum_v0.16.2_linux_arm64.tar.gz"
+      sha256 "640cd624f33bd6204f39af3aec3d743c624edb2cb6ecb7cb9ff6b1aa03d71dff"
     else
-      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.0/pilum_v0.16.0_linux_amd64.tar.gz"
-      sha256 "cca52ee3bb791183b0ab87f15dfb2d83ebb84760f2253b3f09171dc6c84f35af"
+      url "https://github.com/SID-Technologies/pilum/releases/download/v0.16.2/pilum_v0.16.2_linux_amd64.tar.gz"
+      sha256 "1a1a29722277f11f84a05c109adad5bf778b3fd563ace82e3f99f7070f94c631"
     end
   end
 
