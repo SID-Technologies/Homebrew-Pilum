@@ -5,8 +5,7 @@ Cloud-agnostic deployment CLI - define once, deploy anywhere.
 ## Installation
 
 ```bash
-brew tap sid-technologies/pilum
-brew install pilum
+brew install sid-technologies/pilum/pilum
 ```
 
 ## Usage
